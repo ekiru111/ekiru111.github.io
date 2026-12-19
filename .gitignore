@@ -1,0 +1,17 @@
+# ---- Never upload these: private or not part of the website ----
+# CV and transcripts (contain date of birth, registration numbers, grades)
+cv/
+# Certificate scans
+certificates/
+# Original photos (large, and contain GPS location data)
+assets/ernest_*
+# Design samples used to choose the layout
+design-samples/
+# Python virtual environment
+pw-venv/
+
+# ---- System / editor files ----
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
